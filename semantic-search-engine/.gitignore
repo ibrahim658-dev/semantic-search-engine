@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Environment variables / secrets
+.env
+
+# IDE
+.vscode/
+
+# Test/cache files
+.pytest_cache/
+
+# Qdrant/local runtime data
+*.log
+
+# Downloaded corpus (third-party articles) and generated files
+# Recreate with: python src/ingestion/download.py && python src/ingestion/chunk.py
+data/
